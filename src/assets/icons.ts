@@ -1,0 +1,5 @@
+export {default as clear} from "./weather-status-icons/clear-weather-ico-2.svg"
+export {default as overcast} from "./weather-status-icons/overcast-weather-ico-1.svg"
+export {default as partially_cloudy} from "./weather-status-icons/partially-cloudy-weather-ico-1.svg"
+export {default as partially_cloudy_wind} from "./weather-status-icons/partially-cloudy-windy-weather-ico-1.svg"
+export {default as partially_cloudy_rain_snow} from "./weather-status-icons/partially-cloudy-rain-snow-weather-ico-1.svg"

@@ -1,0 +1,17 @@
+.day-forecast {
+  padding: 20px;
+  margin: 0px 0px 0px 10px;
+  height: auto;
+  background-color: aliceblue;
+  .top {
+  }
+
+  .bottom {
+    .block-list {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+    }
+  }
+}

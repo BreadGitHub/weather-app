@@ -1,0 +1,42 @@
+.current-forecast {
+    background-color: aliceblue;
+    width: 300px;
+    .top {
+        font-size: 40px;
+        justify-items: center;
+        span {
+            font-size: 80px;
+            padding: 0;
+            margin: 0;
+        }
+
+        p {
+            margin: 0;
+        }
+    }
+    .block-list {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        .block-item {
+            border: 1px solid;
+            justify-items: center;
+            width: 100%;
+            max-width: 170px;
+            margin: 20px;
+
+            
+        }
+    }
+}
+
+.weather-ico {
+    width: 20px;
+}
+
+span {
+    display: flex;
+    align-items:end;
+}
+

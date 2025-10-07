@@ -1,0 +1,20 @@
+.hour-forecast {
+    padding: 20px;
+    height: 50%;
+    background-color: aliceblue;
+    margin: 20px 0px 0px 10px;
+    .top {
+
+    }
+
+    .bottom {
+
+        .block-list {
+            display: flex;
+            gap: 20px;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+        }
+    }
+}
+
